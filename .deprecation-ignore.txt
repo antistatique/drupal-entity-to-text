@@ -1,0 +1,9 @@
+# Deprecation messages ignored by the drupal.org GitLab CI on Drupal 11.5+.
+# See https://project.pages.drupalcode.org/gitlab_templates/jobs/phpunit/#deprecations
+# The core .deprecation-ignore.txt is appended to this file by the CI.
+
+# The entity_to_text:tika:warmup command (OcrLocalFileCacheWarmup) still
+# extends the legacy Drush\Commands\DrushCommands, which the Symfony
+# DebugClassLoader reports since Drupal 11.5 (third-party code, not ours).
+# @todo Remove once the command is ported to the Drupal core CLI.
+%Method "Consolidation\\AnnotatedCommand\\State\\SavableState::currentState\(\)" might add "State" as a native return type declaration in the future\. Do the same in implementation "Drush\\Commands\\DrushCommands" now%
