@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - ci: test Drupal 11.5 as a stable version
 - build(docker): use Drupal 11.5 as default base image
 - ci(gitlab): always run the next minor Drupal version
+- ci(gitlab): ignore the legacy Drush command deprecation on Drupal 11.5
 - docs(gitlab-ci): refresh outdated Drupal versions in comments
 - ci: stop testing Drupal 11.0 and 11.1, no longer supported by paragraphs
 
