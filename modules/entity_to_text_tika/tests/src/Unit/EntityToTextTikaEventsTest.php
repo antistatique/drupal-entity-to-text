@@ -4,6 +4,7 @@ namespace Drupal\Tests\entity_to_text_tika\Unit;
 
 use Drupal\entity_to_text_tika\Event\EntityToTextTikaEvents;
 use Drupal\Tests\UnitTestCase;
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Group;
 
 /**
@@ -21,6 +22,7 @@ class EntityToTextTikaEventsTest extends UnitTestCase {
    *
    * @dataProvider eventNames
    */
+  #[DataProvider('eventNames')]
   public function testEventNames($event_name, $expected): void {
     $this->assertEquals($expected, $event_name);
   }

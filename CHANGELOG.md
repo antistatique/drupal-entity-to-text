@@ -26,6 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - fix(ci): use the PHPMD 3 `analyze` command
+- test: add the DataProvider attribute missing for PHPUnit 12
 
 ## [1.3.4] - 2026-10-15
 ### Changed
